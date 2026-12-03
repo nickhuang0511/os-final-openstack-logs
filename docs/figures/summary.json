@@ -1,0 +1,68 @@
+{
+  "log_lines": 207820,
+  "lines_by_scenario": {
+    "abnormal": 18434,
+    "normal1": 52312,
+    "normal2": 137074
+  },
+  "error_lines_by_scenario": {
+    "normal1": 25,
+    "normal2": 169,
+    "abnormal": 0
+  },
+  "event_templates": 78,
+  "vms_by_scenario": {
+    "abnormal": 198,
+    "normal1": 557,
+    "normal2": 1315
+  },
+  "labeled_faulty_vms": 4,
+  "median_spawn_sec_by_scenario": {
+    "abnormal": 19.79,
+    "normal1": 19.73,
+    "normal2": 19.74
+  },
+  "faulty_vm_spawn_sec": [
+    29.46,
+    31.27,
+    41.81,
+    50.72
+  ],
+  "spawn_threshold_sec": 22.56,
+  "standard_lifecycle_templates": 23,
+  "rules": [
+    {
+      "rule": "rule_A_level",
+      "TP": 0,
+      "FP": 0,
+      "FN": 4,
+      "TN": 194,
+      "precision": null,
+      "recall": 0.0,
+      "flagged_in_normal": 0,
+      "normal_vms": 1872
+    },
+    {
+      "rule": "rule_B_sequence",
+      "TP": 0,
+      "FP": 3,
+      "FN": 4,
+      "TN": 191,
+      "precision": 0.0,
+      "recall": 0.0,
+      "flagged_in_normal": 5,
+      "normal_vms": 1872
+    },
+    {
+      "rule": "rule_C_spawn",
+      "TP": 4,
+      "FP": 1,
+      "FN": 0,
+      "TN": 193,
+      "precision": 0.8,
+      "recall": 1.0,
+      "flagged_in_normal": 0,
+      "normal_vms": 1872
+    }
+  ]
+}
