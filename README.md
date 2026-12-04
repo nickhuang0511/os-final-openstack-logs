@@ -46,11 +46,13 @@ System logs are often the first evidence engineers check when something goes wro
 
 ## Run the analysis
 
-Python 3.12+ is recommended.
+Python 3.12+ from [python.org](https://www.python.org/downloads/) is recommended (tested with 3.13).
+
+**macOS / Linux**
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate    # Windows: .venv\Scripts\activate
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/download_data.py
 python -m src.parse
@@ -59,7 +61,38 @@ python -m src.detect
 python -m unittest discover -s tests -v
 ```
 
-A full run takes about one minute. The full dataset is downloaded by the second command; `data/sample/` only shows the raw format. Expected results: 207,820 lines parsed with 0 failures, 78 event templates, Rule C threshold 22.56 s, and Rule C with TP 4, FP 1, FN 0. All numbers quoted in the report are written to `docs/figures/summary.json`.
+**Windows (PowerShell)**
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python scripts/download_data.py
+python -m src.parse
+python -m src.explore
+python -m src.detect
+python -m unittest discover -s tests -v
+```
+
+A full run takes about one minute. The full dataset is downloaded by `download_data.py`; `data/sample/` only shows the raw format. Expected results: 207,820 lines parsed with 0 failures, 78 event templates, Rule C threshold 22.56 s, and Rule C with TP 4, FP 1, FN 0. All numbers quoted in the report are written to `docs/figures/summary.json`.
+
+### Troubleshooting on Windows
+
+| Problem | Fix |
+|---|---|
+| `.venv\Scripts\activate` is not recognized | In PowerShell, prefix it with `.\`: `.\.venv\Scripts\Activate.ps1` |
+| "running scripts is disabled on this system" | Run `Set-ExecutionPolicy -Scope Process Bypass`, then activate again (applies to this window only) |
+| `.venv` contains `bin\` instead of `Scripts\`, and installing matplotlib fails while building from source | Your `python` is not the python.org build (for example MSYS2 at `C:\msys64`). Install Python from python.org and create the environment with `py -3.13 -m venv .venv` |
+| `python` opens the Microsoft Store | Reinstall Python and tick **Add python.exe to PATH**, or use `py` instead of `python` |
+| Very slow, or files locked while creating `.venv` | Do not put the project inside a OneDrive-synced folder such as the Desktop |
+| `download_data.py` fails with an SSL or network error | Download `OpenStack.tar.gz` from [Zenodo](https://zenodo.org/records/8196385) in a browser, save it as `data/OpenStack.tar.gz`, and run the script again |
+
+### Reproducibility record
+
+| Date | Machine | Python | Packages | Result |
+|---|---|---|---|---|
+| 2026-12-04 | Windows 11, team member's laptop, fresh download of this repository | 3.13.17 (python.org) | pandas 3.1.2, matplotlib 3.11.2 | All numbers identical; 9/9 tests pass |
+| 2026-12-03 | Linux (Python 3.13), clean copy | 3.13 | pandas 3.0, matplotlib 3.x | All numbers identical; `summary.json` byte-for-byte identical |
 
 ## What the figures show
 
@@ -87,7 +120,7 @@ A full run takes about one minute. The full dataset is downloaded by the second 
 - [x] At least **five informative figures or tables**, with units and captions (seven figures)
 - [x] Dataset source, scope, preprocessing and fields documented
 - [x] Findings connected to operating-systems concepts and limitations
-- [x] Reproducible scripts, dependencies, and run instructions
+- [x] Reproducible scripts, dependencies, and run instructions (re-run by a team member on Windows)
 - [ ] Website report, code repository, and group presentation
 - [x] Individual contributions identified
 
