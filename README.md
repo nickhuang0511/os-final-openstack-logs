@@ -2,7 +2,7 @@
 
 **Topic:** Investigating Operating System Behavior Through System Log Analysis (Topic 1)
 **Dataset:** [Loghub OpenStack](https://github.com/logpai/loghub/tree/master/OpenStack)
-**Group:** 2 · **Members:** 黃羿銘、陳翊綾、劉祐丞、吳冠柏、黃筑筠、李翊瑄、方苡家
+**Group:** 2 · **Members:** 方苡家、劉祐丞、黃筑筠、吳冠柏、陳翊綾、李翊瑄、黃羿銘
 
 [View the report website](https://nickhuang0511.github.io/os-final-openstack-logs/) · [Dataset](#dataset) · [Reproduce the analysis](#run-the-analysis)
 
@@ -132,13 +132,13 @@ In **Settings → Pages**, select **Deploy from a branch**, branch `main`, folde
 
 | Member | Role |
 |---|---|
-| 黃羿銘 | A: project lead and integration |
-| 陳翊綾 | B: Task 1, parsing and dataset profile |
-| 劉祐丞 | C: Task 2, templates and activity analysis |
+| 方苡家 | A: project lead and integration |
+| 劉祐丞 | B: Task 1, parsing and dataset profile |
+| 黃筑筠 | C: Task 2, templates and activity analysis |
 | 吳冠柏 | D: Task 3, detection rules and evaluation |
-| 黃筑筠 | E: Task 4, OS interpretation |
+| 陳翊綾 | E: Task 4, OS interpretation |
 | 李翊瑄 | F: repository and website |
-| 方苡家 | G: reproducibility testing and slides |
+| 黃羿銘 | G: reproducibility testing and slides |
 
 ## Academic integrity
 
