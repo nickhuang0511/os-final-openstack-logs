@@ -2,7 +2,7 @@
 
 **Topic:** Investigating Operating System Behavior Through System Log Analysis (Topic 1)
 **Dataset:** [Loghub OpenStack](https://github.com/logpai/loghub/tree/master/OpenStack)
-**Group:** (TBD) · **Members:** (TBD)
+**Group:** 2 · **Members:** 黃羿銘、陳翊綾、劉祐丞、吳冠柏、黃筑筠、李翊瑄、方苡家
 
 [View the report website](https://nickhuang0511.github.io/os-final-openstack-logs/) · [Dataset](#dataset) · [Reproduce the analysis](#run-the-analysis)
 
@@ -89,7 +89,7 @@ A full run takes about one minute. The full dataset is downloaded by the second 
 - [x] Findings connected to operating-systems concepts and limitations
 - [x] Reproducible scripts, dependencies, and run instructions
 - [ ] Website report, code repository, and group presentation
-- [ ] Individual contributions identified
+- [x] Individual contributions identified
 
 ## Publishing on GitHub Pages
 
@@ -99,13 +99,13 @@ In **Settings → Pages**, select **Deploy from a branch**, branch `main`, folde
 
 | Member | Role |
 |---|---|
-| (TBD) | A: project lead and integration |
-| (TBD) | B: Task 1, parsing and dataset profile |
-| (TBD) | C: Task 2, templates and activity analysis |
-| (TBD) | D: Task 3, detection rules and evaluation |
-| (TBD) | E: Task 4, OS interpretation |
-| (TBD) | F: repository and website |
-| (TBD) | G: reproducibility testing and slides |
+| 黃羿銘 | A: project lead and integration |
+| 陳翊綾 | B: Task 1, parsing and dataset profile |
+| 劉祐丞 | C: Task 2, templates and activity analysis |
+| 吳冠柏 | D: Task 3, detection rules and evaluation |
+| 黃筑筠 | E: Task 4, OS interpretation |
+| 李翊瑄 | F: repository and website |
+| 方苡家 | G: reproducibility testing and slides |
 
 ## Academic integrity
 

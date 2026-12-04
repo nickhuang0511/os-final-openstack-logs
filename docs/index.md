@@ -1,6 +1,6 @@
 # When Failures Leave No Error Message: OpenStack Log Analysis
 
-Operating Systems Final Project · Topic 1 · Group (TBD)
+Operating Systems Final Project · Topic 1 · Group 2
 
 [Back to repository](../README.md) · [Website version](index.html)
 
